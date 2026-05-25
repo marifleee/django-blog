@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load debug %}
+
+{% block content %}
+    <h1>Отладка объекта Post</h1>
+    {% for post in object_list %}
+        <h2>{{ post.title }}</h2>
+        <pre>{{ post|as_dict }}</pre>
+        <hr>
+    {% endfor %}
+{% endblock content %}

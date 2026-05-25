@@ -1,0 +1,19 @@
+{% load debug %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Отладка блога</title>
+</head>
+<body>
+    <h1>Отладка постов блога</h1>
+    <p><a href="/">← На главную</a></p>
+    
+    {% for post in posts %}
+        <div>
+            <h2>{{ post.title }}</h2>
+            <pre>{{ post|as_dict }}</pre>
+        </div>
+        <hr>
+    {% endfor %}
+</body>
+</html>

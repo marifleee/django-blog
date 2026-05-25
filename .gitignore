@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.env
+*.log
+
+# Virtual environment
+.virtualenvs/
+Мария-BLNMXBF9/
+
+# Database
+*.sqlite3
+db.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Django
+*.pyc
+/staticfiles/
+/media/
+
+# Pipenv
+Pipfile.lock
